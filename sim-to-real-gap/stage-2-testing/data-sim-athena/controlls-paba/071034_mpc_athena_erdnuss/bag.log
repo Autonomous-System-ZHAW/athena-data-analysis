@@ -1,0 +1,23 @@
+[WARN] [ros2bag]: Positional "topics" argument deprecated. Please use optional "--topics" argument instead.
+[INFO] [1795763435.340100870] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1795763435.340215130] [rosbag2_recorder]: Event publisher thread: Started
+[INFO] [1795763435.351726373] [rosbag2_recorder]: Starting recording to 'results/rohdaten/athena/isaac/2026-11-27/071034_mpc_athena_erdnuss/bag'
+[INFO] [1795763435.353419326] [rosbag2_recorder]: Listening for topics...
+[INFO] [1795763435.353481625] [rosbag2_recorder]: Recording...
+[INFO] [1795763435.353490565] [rosbag2_recorder]: Topics discovery started.
+[INFO] [1795763435.353646730] [rosbag2_recorder]: use_sim_time set, waiting for /clock before starting recording...
+[INFO] [1795763436.596847581] [rosbag2_recorder]: Sim time /clock found, starting recording.
+[INFO] [1795763436.602042377] [rosbag2_recorder]: Subscribed to topic '/odom'
+[INFO] [1795763436.605220715] [rosbag2_recorder]: Subscribed to topic '/rosout'
+[INFO] [1795763436.608166341] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1795763437.571173952] [rosbag2_recorder]: Subscribed to topic '/scan'
+[INFO] [1795763439.009572019] [rosbag2_recorder]: Subscribed to topic '/ackermann_cmd'
+[INFO] [1795763439.013566382] [rosbag2_recorder]: Subscribed to topic '/compute_time'
+[INFO] [1795763439.018715642] [rosbag2_recorder]: Subscribed to topic '/local_path'
+[INFO] [1795763439.055816458] [rosbag2_recorder]: Subscribed to topic '/trajectory/path'
+[INFO] [1795763439.061941540] [rosbag2_recorder]: Subscribed to topic '/path'
+[INFO] [1795763484.573721641] [rosbag2_recorder]: Topics discovery stopped.
+[INFO] [1795763484.574089286] [rosbag2_recorder]: Pausing recording.
+[INFO] [1795763484.574435699] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1795763484.577851776] [rosbag2_recorder]: Recording stopped
+[INFO] [1795763484.594562285] [rosbag2_recorder]: Event publisher thread: Exited

@@ -1,0 +1,12 @@
+[INFO] [launch]: All log files can be found below /home/baberry/.ros/log/2026-11-24-11-02-13-277775-athena-race-stack-devcontainer-36662
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [inputs_node-1]: process started with pid [36705]
+[INFO] [ekf_node-2]: process started with pid [36706]
+[inputs_node-1] [INFO] [1795518134.255912904] [inputs_node]: inputs_node gestartet: Inputs(gyro_scale=0.017453292519943295, rate_variance=1e-05, speed_scale=0.9651, speed_variance=0.0004, lateral_variance=0.0001, bias=GyroBias(alpha=0.02, still_time=1.0, max_rate=0.01, standstill_speed=0.05, bias=0.0))
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[ekf_node-2] [INFO] [1795518186.940671150] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[inputs_node-1] /home/baberry/ros2_ws/install/paba_localization/lib/python3.12/site-packages/paba_localization/inputs_node.py:82: RuntimeWarning: coroutine 'Executor._make_handler.<locals>.handler' was never awaited
+[inputs_node-1]   pass
+[inputs_node-1] RuntimeWarning: Enable tracemalloc to get the object allocation traceback
+[INFO] [ekf_node-2]: process has finished cleanly [pid 36706]
+[INFO] [inputs_node-1]: process has finished cleanly [pid 36705]

@@ -1,0 +1,31 @@
+[WARN] [ros2bag]: Positional "topics" argument deprecated. Please use optional "--topics" argument instead.
+[INFO] [1795516433.276685589] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1795516433.276743441] [rosbag2_recorder]: Event publisher thread: Started
+[INFO] [1795516433.283990834] [rosbag2_recorder]: Starting recording to 'results/rohdaten/athena/fahrzeug/2026-11-24/103352_mpc_athena_kurs_b/bag'
+[INFO] [1795516433.289664496] [rosbag2_recorder]: Subscribed to topic '/rosout'
+[INFO] [1795516433.289969276] [rosbag2_recorder]: Listening for topics...
+[INFO] [1795516433.290039017] [rosbag2_recorder]: Recording...
+[INFO] [1795516433.289988461] [rosbag2_recorder]: Topics discovery started.
+[INFO] [1795516433.331627959] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1795516433.333872972] [rosbag2_recorder]: Subscribed to topic '/tf_static'
+[INFO] [1795516433.338780908] [rosbag2_recorder]: Subscribed to topic '/vicon/athena_with_wheel_tracker/athena_with_wheel_tracker'
+[INFO] [1795516433.489363827] [rosbag2_recorder]: Subscribed to topic '/localization/odom'
+[INFO] [1795516433.843297191] [rosbag2_recorder]: Subscribed to topic '/odom'
+[INFO] [1795516434.890444032] [rosbag2_recorder]: Subscribed to topic '/commands/motor/speed'
+[INFO] [1795516434.893311382] [rosbag2_recorder]: Subscribed to topic '/commands/servo/position'
+[INFO] [1795516435.966296278] [rosbag2_recorder]: Subscribed to topic '/sensors/core'
+[INFO] [1795516435.971054120] [rosbag2_recorder]: Subscribed to topic '/sensors/servo_position_command'
+[INFO] [1795516435.981148271] [rosbag2_recorder]: Subscribed to topic '/sensors/imu'
+[INFO] [1795516435.986820489] [rosbag2_recorder]: Subscribed to topic '/sensors/imu/raw'
+[INFO] [1795516436.900198507] [rosbag2_recorder]: Subscribed to topic '/localization/wheel_twist'
+[INFO] [1795516436.902719947] [rosbag2_recorder]: Subscribed to topic '/localization/imu'
+[INFO] [1795516439.904932208] [rosbag2_recorder]: Subscribed to topic '/path'
+[INFO] [1795516439.910526944] [rosbag2_recorder]: Subscribed to topic '/ackermann_cmd'
+[INFO] [1795516439.913164977] [rosbag2_recorder]: Subscribed to topic '/local_path'
+[INFO] [1795516439.916310829] [rosbag2_recorder]: Subscribed to topic '/compute_time'
+[INFO] [1795516439.923798890] [rosbag2_recorder]: Subscribed to topic '/trajectory/path'
+[INFO] [1795516487.198842370] [rosbag2_recorder]: Topics discovery stopped.
+[INFO] [1795516487.199011761] [rosbag2_recorder]: Pausing recording.
+[INFO] [1795516487.199085595] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1795516487.218469588] [rosbag2_recorder]: Recording stopped
+[INFO] [1795516487.219918788] [rosbag2_recorder]: Event publisher thread: Exited

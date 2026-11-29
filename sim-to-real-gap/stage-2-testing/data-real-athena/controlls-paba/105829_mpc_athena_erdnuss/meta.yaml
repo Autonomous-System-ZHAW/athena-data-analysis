@@ -1,0 +1,20 @@
+lauf: 105829_mpc_athena_erdnuss
+zeitpunkt: '2026-11-24T10:58:29'
+sim: 'false'
+vehicle: athena
+controller: mpc
+path: athena_erdnuss
+speed: 0.5
+ausgang: Ziel
+notiz: ''
+vicon_topic: /vicon/athena_with_wheel_tracker/athena_with_wheel_tracker
+pose_topic: /localization/odom
+kette: sim.launch.py
+git:
+  commit: 1a5f3f054d2a51665a0b97be674a1f43b0b78fca
+  dirty: true
+git_regler_node:
+  commit: df24893c26e37eefed0caa292060cd425f0704c6
+  dirty: false
+aufruf: paba.py vehicle-run --controller mpc --path athena_erdnuss
+host: athena-race-stack-devcontainer

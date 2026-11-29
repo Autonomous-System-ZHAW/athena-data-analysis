@@ -1,0 +1,21 @@
+lauf: 070008_mpc_athena_kurs
+zeitpunkt: '2026-11-27T07:00:08'
+sim: isaac
+vehicle: athena
+controller: mpc
+path: athena_kurs
+speed: 0.5
+ausgang: Ziel
+notiz: ''
+ungueltig: ''
+vicon_topic: null
+pose_topic: /odom
+kette: sim.launch.py
+git:
+  commit: unbekannt
+  dirty: null
+git_regler_node:
+  commit: 0abc23998351ebf3dd6d373ae1b93a4721110533
+  dirty: true
+aufruf: paba.py vehicle-run --sim isaac --vehicle athena --controller mpc --path athena_kurs
+host: athena-simulation-isaac-sim-devcontainer

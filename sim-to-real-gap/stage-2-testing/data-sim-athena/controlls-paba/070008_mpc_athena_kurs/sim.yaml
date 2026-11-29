@@ -1,0 +1,14 @@
+sim_node:
+  ros__parameters:
+    simulation:
+      update_rate: 50.0
+      frame_id: map
+      child_frame_id: base_link
+    display:
+      color:
+      - 0.2
+      - 0.6
+      - 1.0
+controller_node:
+  ros__parameters:
+    speed: 0.5

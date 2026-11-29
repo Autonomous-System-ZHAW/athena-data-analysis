@@ -1,0 +1,9 @@
+[INFO] [launch]: All log files can be found below /home/baberry/.ros/log/2026-11-24-10-58-30-291768-athena-race-stack-devcontainer-35098
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [inputs_node-1]: process started with pid [35120]
+[INFO] [ekf_node-2]: process started with pid [35121]
+[inputs_node-1] [INFO] [1795517911.255572997] [inputs_node]: inputs_node gestartet: Inputs(gyro_scale=0.017453292519943295, rate_variance=1e-05, speed_scale=0.9651, speed_variance=0.0004, lateral_variance=0.0001, bias=GyroBias(alpha=0.02, still_time=1.0, max_rate=0.01, standstill_speed=0.05, bias=0.0))
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[ekf_node-2] [INFO] [1795517963.151227033] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [ekf_node-2]: process has finished cleanly [pid 35121]
+[INFO] [inputs_node-1]: process has finished cleanly [pid 35120]
